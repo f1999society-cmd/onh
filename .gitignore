@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+dist/
+build/
+*.exe
+venv/
+.env
+.DS_Store
+*.log
+*.json
+output.json
